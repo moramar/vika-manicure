@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Golos+Text:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body { background: #faf5ef; color: #2f211e; font-family: 'Golos Text', sans-serif; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid #a1485f; outline-offset: 4px; }
+  section[id] { scroll-margin-top: 1rem; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-[1280px] px-5 sm:px-9 lg:px-14; }
+  .display { font-family: 'Cormorant Garamond', Georgia, serif; }
+  .eyebrow { @apply text-sm font-medium tracking-[.13em] text-[#672638]; }
+  .pill { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full text-sm font-medium; }
+  .primary { @apply bg-[#672638] px-5 text-[#fff8f2] hover:bg-[#4c1827]; }
+  .field { @apply grid gap-1.5 text-sm font-medium; }
+  .field :is(input, select, textarea) { @apply min-h-11 w-full min-w-0 rounded-lg border border-[#ac9489] bg-[#fffaf5] px-3 py-2; }
+}

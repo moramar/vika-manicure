@@ -1,0 +1,10 @@
+{
+  "description": "Визитка мастера маникюра Вики: знакомит с услугами, помогает оценить работы и быстро связаться для записи.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
